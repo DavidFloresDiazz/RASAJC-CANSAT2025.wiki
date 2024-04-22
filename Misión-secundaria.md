@@ -8,7 +8,9 @@ Para la realización del primer método, antes del lanzamiento del CANSAT al air
 después del aterrizaje leer el contenido de la tarjeta mediante un lector usb. Después en el programa gratuito VLC, sacamos fotogramas en formato .TIFF 
 que pasamos por un código en Python diseñado por el miembro del equipo-David Flores Díaz, algoritmo que ejecutamos dentro de la consola de Python de QGIS 
 puesto que utiliza extensiones de este programa. Este código lo que hace es extraernos el NExG de la imagen .tiff, que nos devuelve una imagen una escala de grises específica. A esto le ponemos la paleta cromática de análisis forestal RdYlGn que va de rojo a verde. Y finalmente activamos el histograma para marcar más las diferencias de colores. Todo esto dentro del programa QGIS.De esta manera el usuario en la estación de tierra puede visualizar de manera sencilla en la imagen real el riesgo de incendio desde el rojo pasando al verde.
+
 **Fotograma de la zona de estudio:**
 ![Fotograma de la zona de estudio](https://github.com/DavidFloresDiazz/CANSATStratosense/assets/167525138/c049ac37-df80-4b06-8c59-5e8837434c97)
+
 **Imagen anterior procesada mediante nuestro algoritmo, extracción del NExG y aplicada paleta RdYlGn**
 ![Imagen anterior procesada mediante nuestro algoritmo, extracción del NExG y aplicada paleta RdYlGn](https://github.com/DavidFloresDiazz/CANSATStratosense/assets/167525138/571cf6dc-a5e4-4b63-b0e6-207cb34c4282)
