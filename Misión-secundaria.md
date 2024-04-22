@@ -1,6 +1,6 @@
 Nuestra misión secundaria es la **estimación del riesgo de incendio** en la zona sobre la que lanzamos nuestro CanSat. Esto lo conseguimos usando dos métodos que, combinados nos dan una estimación del riego de incendio muy precisa.
 
-El primer método es gráfico y utilizamos para ello una técnica mundialmente reconocida: el análisis del índice de Exceso de Varde Normalizado(NExV), 
+El **primer método es gráfico** y utilizamos para ello una técnica mundialmente reconocida: el análisis del índice de Exceso de Varde Normalizado(NExV), 
 a partir del cual obtenemos el riesgo de incendio visualmente, gracias a fotos tomadas en una mini cámara con una SD de 32GB. El segundo método se basa
 en la obtención de medidas in situ de la humedad del combustible fino muerto en la zona registrada por la cámara.
 
@@ -14,3 +14,11 @@ puesto que utiliza extensiones de este programa. Este código lo que hace es ext
 
 **Imagen anterior procesada mediante nuestro algoritmo, extracción del NExG y aplicada paleta RdYlGn**
 ![Imagen anterior procesada mediante nuestro algoritmo, extracción del NExG y aplicada paleta RdYlGn](https://github.com/DavidFloresDiazz/CANSATStratosense/assets/167525138/571cf6dc-a5e4-4b63-b0e6-207cb34c4282)
+
+El **segundo método de estimación del riesgo de incendio** en la zona objeto de estudio es el siguiente: nuestro CanSat una vez que aterriza actúa como una sonda midiendo y 
+emitiendo en tiempo real datos de humedad del aire y temperatura a ras de suelo, esos datos son el input de nuestro algoritmo (escrito por otro miembro 
+del equipo-Carlos Casas) para estimar la humedad del combustible fino muerto computando a través de los datos ofrecidos por el Ministerio 
+de Medio Ambiente y corrigiendo los valores dependiendo de la hora del dia, mes, exposición y orientación del lugar (estos datos los coge automáticamente del equipo del usuario o estación de tierra). Esto, sumado a unos cálculos (muy largos para este documento), nos dan ese índice. 
+A continuación las tablas del INIA que utiliza el Ministerio de Medio Ambiente que hemos usado para computar nuestros datos.
+
+![CombFinoMuerto](https://github.com/DavidFloresDiazz/CANSATStratosense/assets/167525138/2274eab6-9896-4ebb-b965-ec81c35677cf)
